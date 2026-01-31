@@ -1,0 +1,106 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background: var(--color-bg-gradient);
+  color: var(--color-ink);
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: 24px;
+  padding: 32px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 18px 40px rgba(20, 20, 24, 0.12);
+  display: grid;
+  gap: 16px;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card h1 {
+  margin: 0;
+  font-family: var(--font-display);
+}
+
+.card p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+input {
+  border-radius: 12px;
+  border: 1px solid rgba(27, 27, 31, 0.2);
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.primaryButton {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  background: var(--color-primary);
+  color: var(--color-primary-ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primaryButton:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.error {
+  color: var(--color-danger);
+  font-size: 13px;
+}
+
+.back {
+  border: none;
+  background: none;
+  color: var(--color-primary);
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.langToggle {
+  display: flex;
+  background: var(--color-panel);
+  border-radius: 999px;
+  padding: 4px;
+  border: 1px solid rgba(27, 15, 47, 0.1);
+}
+
+.langButton,
+.langActive {
+  border: none;
+  background: transparent;
+  padding: 6px 12px;
+  font-weight: 600;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.langActive {
+  background: var(--color-night);
+  color: #fef2e8;
+}

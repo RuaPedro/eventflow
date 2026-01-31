@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css');
+
+:root {
+  --font-body: 'Bricolage Grotesque', 'Space Grotesk', sans-serif;
+  --font-display: 'Unbounded', 'Bricolage Grotesque', sans-serif;
+  --color-ink: #0b1323;
+  --color-muted: #41506a;
+  --color-bg: #f4ecd6;
+  --color-surface: #ffffff;
+  --color-panel: #ccc7f0;
+  --color-primary: #ff8c2a;
+  --color-primary-ink: #0b1323;
+  --color-secondary: #f0c24b;
+  --color-accent: #1fb7a6;
+  --color-night: #0b1f2b;
+  --color-success-bg: #d6f2e2;
+  --color-success-ink: #1b6a4a;
+  --color-warning-bg: #f2e2bf;
+  --color-warning-ink: #8a4b10;
+  --color-danger: #b13b3b;
+  --color-danger-bg: #f3d8cc;
+  --color-bg-gradient: radial-gradient(circle at top, #f7e4b8 0%, #f4ecd6 45%, #cfe7e4 100%);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  font-weight: 400;
+  font-size: 17px;
+  color: var(--color-ink);
+  background-color: var(--color-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #35e7ff 0%,
+    #2fa8ff 20%,
+    #3a5bff 45%,
+    #6f32ff 70%,
+    #b54cff 85%,
+    #ff5fb7 100%
+  );
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #35e7ff 0%,
+    #1f8dff 20%,
+    #2b4dff 45%,
+    #7a28ff 70%,
+    #c043ff 85%,
+    #ff5fb7 100%
+  );
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #8b4dff transparent;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg-gradient);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
